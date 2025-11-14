@@ -1,0 +1,118 @@
+{
+  "sections": [
+    {
+      "id": "sanduiches",
+      "title": "Sanduíches",
+      "items": [
+        {
+          "id": "x-burguer",
+          "name": "X-Burguer",
+          "price": 18.0,
+          "ingredients": [
+            "Pão",
+            "Hambúrguer 120g",
+            "Queijo",
+            "Alface",
+            "Tomate",
+            "Molho especial"
+          ],
+          "options": [
+            {
+              "id": "extra-queijo",
+              "name": "Extra queijo",
+              "price": 2.5
+            },
+            {
+              "id": "ovo",
+              "name": "Ovo",
+              "price": 3.0
+            },
+            {
+              "id": "bacon",
+              "name": "Bacon",
+              "price": 4.0
+            },
+            {
+              "id": "sem-cebola",
+              "name": "Sem cebola (gratuito)",
+              "price": 0.0
+            }
+          ]
+        },
+        {
+          "id": "x-salada",
+          "name": "X-Salada",
+          "price": 20.0,
+          "ingredients": [
+            "Pão",
+            "Hambúrguer 120g",
+            "Queijo",
+            "Alface",
+            "Tomate",
+            "Ovo"
+          ],
+          "options": [
+            {
+              "id": "extra-queijo",
+              "name": "Extra queijo",
+              "price": 2.5
+            },
+            {
+              "id": "ovo",
+              "name": "Ovo",
+              "price": 3.0
+            },
+            {
+              "id": "bacon",
+              "name": "Bacon",
+              "price": 4.0
+            },
+            {
+              "id": "sem-cebola",
+              "name": "Sem cebola (gratuito)",
+              "price": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "porcoes",
+      "title": "Porções",
+      "items": [
+        {
+          "id": "batata-frita",
+          "name": "Batata Frita",
+          "price": 12.0,
+          "ingredients": [
+            "Batata",
+            "Sal",
+            "Molho (opcional)"
+          ],
+          "options": [
+            {
+              "id": "extra-queijo",
+              "name": "Extra queijo",
+              "price": 2.5
+            },
+            {
+              "id": "ovo",
+              "name": "Ovo",
+              "price": 3.0
+            },
+            {
+              "id": "bacon",
+              "name": "Bacon",
+              "price": 4.0
+            },
+            {
+              "id": "sem-cebola",
+              "name": "Sem cebola (gratuito)",
+              "price": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

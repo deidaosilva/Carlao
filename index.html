@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lancheria — Pedido Online</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="top">
+    <img src="/logo.png" alt="Logo" class="logo" />
+    <div>
+      <h1>Lancheria</h1>
+      <p class="slogan">O melhor lanche da cidade — peça já!</p>
+    </div>
+  </header>
+
+  <main>
+    <section id="menu"></section>
+
+    <aside class="cart">
+      <h2>Seu pedido</h2>
+      <div id="cart-list">Carrinho vazio</div>
+
+      <div style="margin-top:10px;">
+        <label>
+          <input type="radio" name="fulfillment" value="retirada" checked> Retirada
+        </label>
+        <label style="margin-left:8px;">
+          <input type="radio" name="fulfillment" value="tele"> Tele (R$ 10,00 a mais no perímetro urbano)
+        </label>
+      </div>
+
+      <div style="margin-top:8px;">
+        <label>Observações:</label>
+        <textarea id="obs" placeholder="Ex: sem cebola, trocar pão..."></textarea>
+      </div>
+
+      <div class="totals">
+        <div>Subtotal: <span id="subtotal">R$ 0,00</span></div>
+        <div>Taxa tele: <span id="taxaTele">R$ 0,00</span></div>
+        <div><strong>Total: <span id="total">R$ 0,00</span></strong></div>
+      </div>
+
+      <button id="btn-whatsapp">Enviar para WhatsApp</button>
+      <button id="btn-print">Enviar e Imprimir (lancheria)</button>
+    </aside>
+  </main>
+
+  <footer>
+    <small>Telefone/WhatsApp: (51) 3722-5848</small>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
